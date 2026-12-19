@@ -1,0 +1,35 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-19 12:43:31,174 [    INFO] Validating 7 files
+2026-12-19 12:43:38,849 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:43:38,850 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:43:38,955 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:43:39,110 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:43:39,212 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:43:39,303 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:43:39,310 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:43:48,698 [    INFO] [1/7] sub-Cell12/sub-Cell12_ses-session-12_image.nwb: OK
+2026-12-19 12:43:48,920 [    INFO] [2/7] sub-Cell07/sub-Cell07_ses-session-07_image.nwb: OK
+2026-12-19 12:43:49,228 [    INFO] [3/7] sub-Cell11/sub-Cell11_ses-session-11_image.nwb: OK
+2026-12-19 12:43:49,288 [    INFO] [4/7] sub-Cell04/sub-Cell04_ses-session-04_image.nwb: OK
+2026-12-19 12:43:49,520 [    INFO] [5/7] sub-Cell16/sub-Cell16_ses-session-16_image.nwb: OK
+2026-12-19 12:43:49,563 [    INFO] [6/7] sub-Cell13/sub-Cell13_ses-session-13_image.nwb: OK
+2026-12-19 12:43:49,730 [    INFO] [7/7] sub-Cell03/sub-Cell03_ses-session-03_image.nwb: OK
+2026-12-19 12:43:50,502 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 7
+By severity:
+  INFO: 7
+By validator:
+  dandi: 7
+By standard:
+  DANDI-LAYOUT: 7
+2026-12-19 12:43:50,502 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.43.29Z-4014.log
+2026-12-19 12:43:51,069 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.43.51Z-7218.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
